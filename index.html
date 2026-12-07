@@ -391,7 +391,7 @@
 
 <script>
 const DATA = {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-07",
   "organizations": [
     { "id": "ufc", "name": "UFC" },
     { "id": "rizin", "name": "RIZIN" },
@@ -401,43 +401,51 @@ const DATA = {
     { "id": "rise", "name": "RISE" }
   ],
   "events": [
-    { "id": "ufc-fn294", "org": "ufc", "title": "UFC Fight Night: Procházka vs. Stirling", "date": "2026-11-21", "location": "ABHA Arena, ドーハ, カタール", "sourceUrl": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Proch%C3%A1zka_vs._Stirling" },
-    { "id": "ufc-335", "org": "ufc", "title": "UFC 335: Oliveira vs. Lopes", "date": "2026-12-12", "location": "T-Mobile Arena, ラスベガス, ネバダ州, アメリカ", "sourceUrl": "https://en.wikipedia.org/wiki/UFC_335" },
-    { "id": "ufc-fn-dallas", "org": "ufc", "title": "UFC Fight Night: Rodriguez vs. Garcia", "date": "2027-01-16", "location": "American Airlines Center, ダラス, テキサス州, アメリカ", "sourceUrl": "https://mmasucka.com/ufc/events/ufc-fight-night-rodriguez-vs-garcia/" },
-    { "id": "ufc-336", "org": "ufc", "title": "UFC 336: Van vs. Kape", "date": "2027-01-30", "location": "Scotiabank Arena, トロント, オンタリオ州, カナダ", "sourceUrl": "https://cagesidepress.com/2026/10/24/prates-vs-morales-for-interim-gold-van-vs-kape-announced-for-ufc-336/" },
-    { "id": "ufc-fn-sydney", "org": "ufc", "title": "UFC Fight Night: Salkilld vs. Saint Denis", "date": "2027-02-07", "location": "Afterpay Arena, シドニー, オーストラリア", "sourceUrl": "https://cagesidepress.com/2026/10/27/quillan-salkilld-vs-benoit-saint-denis-set-to-headline-ufc-sydney-on-feb-6/" },
-    { "id": "ufc-337", "org": "ufc", "title": "UFC 337", "date": "2027-02-20", "location": "Kia Center, オーランド, フロリダ州, アメリカ", "sourceUrl": "https://mmasucka.com/news/ufc-337-headed-to-orlando-kia-center-to-host-ufcs-fifth-event-in-the-city/" },
-
-    { "id": "super-rizin-6", "org": "rizin", "title": "Super RIZIN 6", "date": "2026-12-31", "location": "バンテリンドーム ナゴヤ, 名古屋, 日本", "sourceUrl": "https://mmasucka.com/news/rizin-announces-final-2026-card-with-razhabali-shaidulloevs-farewell-fight-and-three-title-bouts/" },
-
-    { "id": "deep-134-impact", "org": "deep", "title": "DEEP 134 IMPACT", "date": "2026-11-22", "location": "New Pier Hall, 東京", "sourceUrl": "https://www.deep2001.com/deep-134-impact/" },
-    { "id": "deep-jewels-55", "org": "deep", "title": "DEEP JEWELS 55", "date": "2026-11-23", "location": "New Pier Hall, 東京", "sourceUrl": "https://www.deep2001.com/category/event/" },
-
-    { "id": "one-samurai5", "org": "one", "title": "ONE SAMURAI 5", "date": "2026-11-18", "location": "EBARA WAVEアリーナおおた, 東京", "sourceUrl": "https://gonkaku.jp/articles/24604" },
-    { "id": "one-ff179", "org": "one", "title": "ONE Friday Fights 179", "date": "2026-11-20", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.onefc.com/events/" },
     { "id": "one-ff180", "org": "one", "title": "ONE Friday Fights 180", "date": "2026-11-27", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.onefc.com/events/" },
     { "id": "one-samurai6", "org": "one", "title": "ONE SAMURAI 6", "date": "2026-12-02", "location": "横浜BUNTAI, 神奈川", "sourceUrl": "https://gonkaku.jp/articles/24604" },
     { "id": "one-ff181", "org": "one", "title": "ONE Friday Fights 181 & The Inner Circle 41", "date": "2026-12-04", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.onefc.com/events/one-friday-fights-181/" },
+    { "id": "rise-west33", "org": "rise", "title": "RISE WEST.33", "date": "2026-12-06", "location": "西鉄ホール, 福岡", "sourceUrl": "https://rise-rc.com/event/west33/" },
     { "id": "one-ff182", "org": "one", "title": "ONE Friday Fights 182", "date": "2026-12-11", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.onefc.com/events/" },
-    { "id": "one-fn50", "org": "one", "title": "ONE Fight Night 50", "date": "2026-12-19", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.onefc.com/events/onefightnight50/" },
+    { "id": "ufc-335", "org": "ufc", "title": "UFC 335: Oliveira vs. Lopes", "date": "2026-12-12", "location": "T-Mobile Arena, ラスベガス, ネバダ州, アメリカ", "sourceUrl": "https://en.wikipedia.org/wiki/UFC_335" },
+    { "id": "deep-tokyo-impact-2026-6th", "org": "deep", "title": "DEEP TOKYO IMPACT 2026 6th ROUND", "date": "2026-12-13", "location": "New Pier Hall, 東京", "sourceUrl": "https://www.deep2001.com/deep-tokyo-impact-2026-6th-round/" },
+    { "id": "deep-135-impact", "org": "deep", "title": "DEEP 135 IMPACT", "date": "2026-12-13", "location": "New Pier Hall, 東京", "sourceUrl": "https://www.deep2001.com/deep-135/" },
+    { "id": "krush-195", "org": "k1", "title": "Krush.195", "date": "2026-12-13", "location": "後楽園ホール, 東京", "sourceUrl": "https://www.k-1.co.jp/krush/schedule" },
     { "id": "one-ff183", "org": "one", "title": "ONE Friday Fights 183", "date": "2026-12-18", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.onefc.com/events/" },
+    { "id": "one-fn50", "org": "one", "title": "ONE Fight Night 50", "date": "2026-12-19", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.onefc.com/events/onefightnight50/" },
+    { "id": "rise-worldseries-1220", "org": "rise", "title": "RISE WORLD SERIES 2026", "date": "2026-12-20", "location": "Kanadevia Hall, 東京", "sourceUrl": "https://rise-rc.com/event/ws2026tokyo/" },
+    { "id": "krush-kobe-1220", "org": "k1", "title": "Krush ~in KOBE~", "date": "2026-12-20", "location": "神戸芸術センター 芸術劇場, 神戸", "sourceUrl": "https://eplus.jp/sf/detail/0131700005" },
+    { "id": "deep-osaka-impact-2026-6th", "org": "deep", "title": "DEEP OSAKA IMPACT 2026 6th ROUND", "date": "2026-12-26", "location": "住吉区民センター, 大阪", "sourceUrl": "https://www.boutreview.com/3/events/event/261226deep" },
+    { "id": "deep-osaka-impact-2026-7th", "org": "deep", "title": "DEEP OSAKA IMPACT 2026 7th ROUND", "date": "2026-12-26", "location": "住吉区民センター, 大阪", "sourceUrl": "https://www.boutreview.com/3/events/event/261226deep" },
+    { "id": "k1-worldmax-2026-final", "org": "k1", "title": "K-1 WORLD MAX 2026 Final8", "date": "2026-12-29", "location": "横浜BUNTAI, 神奈川", "sourceUrl": "https://www.k-1.co.jp/schedule/16669" },
+    { "id": "super-rizin-6", "org": "rizin", "title": "Super RIZIN 6", "date": "2026-12-31", "location": "バンテリンドーム ナゴヤ, 名古屋, 日本", "sourceUrl": "https://www.rizin.tv/products/rizin-nye-in-nagoya" },
+
     { "id": "one-ff184", "org": "one", "title": "ONE Friday Fights 184", "date": "2027-01-08", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.ufcalendar.com/events/one-friday-fights-184-2027-01-08" },
     { "id": "one-fn51", "org": "one", "title": "ONE Fight Night 51", "date": "2027-01-09", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.ufcalendar.com/events/one-fight-night-51-2027-01-09" },
     { "id": "one-ff185", "org": "one", "title": "ONE Friday Fights 185", "date": "2027-01-15", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.ufcalendar.com/events/one-friday-fights-185-2027-01-15" },
+    { "id": "ufc-fn-dallas", "org": "ufc", "title": "UFC Fight Night: Rodriguez vs. Garcia", "date": "2027-01-16", "location": "American Airlines Center, ダラス, テキサス州, アメリカ", "sourceUrl": "https://mmasucka.com/ufc/events/ufc-fight-night-rodriguez-vs-garcia/" },
+    { "id": "one-samurai-7", "org": "one", "title": "ONE SAMURAI 7", "date": "2027-01-16", "location": "東京", "sourceUrl": "https://www.mykhel.com/more-sports/one-samurai-7-kholmirzaev-and-wakamatsu-set-for-high-stakes-world-title-rematch-460727.html" },
     { "id": "one-ff186", "org": "one", "title": "ONE Friday Fights 186", "date": "2027-01-22", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.ufcalendar.com/events/one-friday-fights-186-2027-01-22" },
+    { "id": "ufc-fn-bonfim-brady", "org": "ufc", "title": "UFC Fight Night: Bonfim vs. Brady", "date": "2027-01-23", "location": "Meta APEX, ラスベガス, ネバダ州, アメリカ", "sourceUrl": "https://mmasucka.com/news/gabriel-bonfim-vs-sean-brady-set-to-headline-ufc-vegas-125/" },
+    { "id": "rise-204", "org": "rise", "title": "RISE 204", "date": "2027-01-24", "location": "後楽園ホール, 東京", "sourceUrl": "https://gonkaku.jp/articles/25526" },
     { "id": "one-ff187", "org": "one", "title": "ONE Friday Fights 187", "date": "2027-01-29", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.ufcalendar.com/events/one-friday-fights-187-2027-01-29" },
+    { "id": "ufc-336", "org": "ufc", "title": "UFC 336: Van vs. Kape", "date": "2027-01-30", "location": "Scotiabank Arena, トロント, オンタリオ州, カナダ", "sourceUrl": "https://cagesidepress.com/2026/10/24/prates-vs-morales-for-interim-gold-van-vs-kape-announced-for-ufc-336/" },
+
+    { "id": "ufc-fn-sydney", "org": "ufc", "title": "UFC Fight Night: Salkilld vs. Saint Denis", "date": "2027-02-07", "location": "Afterpay Arena, シドニー, オーストラリア", "sourceUrl": "https://cagesidepress.com/2026/10/27/quillan-salkilld-vs-benoit-saint-denis-set-to-headline-ufc-sydney-on-feb-6/" },
+    { "id": "one-samurai-8", "org": "one", "title": "ONE SAMURAI 8", "date": "2027-02-11", "location": "横浜BUNTAI, 神奈川", "sourceUrl": "https://jasumo.com/?p=67242" },
+    { "id": "k1-worldgp-2027-opener", "org": "k1", "title": "K-1 WORLD GP 2027 ~-90kg世界最強決定トーナメント開幕戦~", "date": "2027-02-11", "location": "国立代々木競技場第二体育館, 東京", "sourceUrl": "https://news.yahoo.co.jp/articles/17ca0da89c8522c8ba3b8041bbc5767182ec50ce" },
     { "id": "one-ff188", "org": "one", "title": "ONE Friday Fights 188", "date": "2027-02-12", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.ufcalendar.com/events/one-friday-fights-188-2027-02-12" },
+    { "id": "ufc-fn-pyfer-nickal", "org": "ufc", "title": "UFC Fight Night: Pyfer vs. Nickal", "date": "2027-02-13", "location": "Rocket Arena, クリーブランド, オハイオ州, アメリカ", "sourceUrl": "https://agentmma.com/news/92892-joe-pyfer-and-bo-nickal-to-headline-ufc-cleveland-on-february-13" },
     { "id": "one-ff189", "org": "one", "title": "ONE Friday Fights 189", "date": "2027-02-19", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.ufcalendar.com/events/one-friday-fights-189-2027-02-19" },
+    { "id": "ufc-337", "org": "ufc", "title": "UFC 337", "date": "2027-02-20", "location": "Kia Center, オーランド, フロリダ州, アメリカ", "sourceUrl": "https://mmasucka.com/news/ufc-337-headed-to-orlando-kia-center-to-host-ufcs-fifth-event-in-the-city/" },
     { "id": "one-fn52", "org": "one", "title": "ONE Fight Night 52", "date": "2027-02-20", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.ufcalendar.com/events/one-fight-night-52-2027-02-20" },
     { "id": "one-ff190", "org": "one", "title": "ONE Friday Fights 190", "date": "2027-02-26", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.ufcalendar.com/events/one-friday-fights-190-2027-02-26" },
+
+    { "id": "one-ff191", "org": "one", "title": "ONE Friday Fights 191", "date": "2027-03-05", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.ufcalendar.com/events/one-friday-fights-191-2027-03-05" },
     { "id": "one-fn53", "org": "one", "title": "ONE Fight Night 53", "date": "2027-03-06", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.ufcalendar.com/events/one-fight-night-53-2027-03-06" },
-
-    { "id": "k1-1123", "org": "k1", "title": "K-1 REVENGE II", "date": "2026-11-23", "location": "後楽園ホール, 東京", "sourceUrl": "https://www.k-1.co.jp/schedule/16670" },
-    { "id": "krush-195", "org": "k1", "title": "Krush.195", "date": "2026-12-13", "location": "後楽園ホール, 東京", "sourceUrl": "https://www.k-1.co.jp/krush/schedule" },
-    { "id": "k1-worldmax-2026-final", "org": "k1", "title": "K-1 WORLD MAX 2026 Final8", "date": "2026-12-29", "location": "横浜BUNTAI, 神奈川", "sourceUrl": "https://www.k-1.co.jp/schedule/16669" },
-
-    { "id": "rise-west33", "org": "rise", "title": "RISE WEST.33", "date": "2026-12-06", "location": "西鉄ホール, 福岡", "sourceUrl": "https://rise-rc.com/event/west33/" },
-    { "id": "rise-worldseries-1220", "org": "rise", "title": "RISE WORLD SERIES 2026", "date": "2026-12-20", "location": "Kanadevia Hall, 東京", "sourceUrl": "https://rise-rc.com/event/ws2026tokyo/" }
+    { "id": "one-ff192", "org": "one", "title": "ONE Friday Fights 192", "date": "2027-03-12", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.ufcalendar.com/events/one-friday-fights-192-2027-03-12" },
+    { "id": "one-ff193", "org": "one", "title": "ONE Friday Fights 193", "date": "2027-03-19", "location": "Lumpinee Stadium, バンコク, タイ", "sourceUrl": "https://www.ufcalendar.com/events/one-friday-fights-193-2027-03-19" },
+    { "id": "one-174-qatar", "org": "one", "title": "ONE 174: Doha", "date": "2027-03-26", "location": "Aspire Dome, ドーハ, カタール", "sourceUrl": "https://www.onefc.com/press-releases/one-championship-and-visit-qatar-renew-landmark-three-year-partnership/" },
+    { "id": "rise-ryogoku-0327", "org": "rise", "title": "RISE ビッグマッチ 両国国技館大会", "date": "2027-03-27", "location": "両国国技館, 東京", "sourceUrl": "https://gonkaku.jp/articles/25526" }
   ]
 };
 
